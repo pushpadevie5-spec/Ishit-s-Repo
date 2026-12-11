@@ -1,0 +1,15 @@
+Package: com.pushpadevie5.dynamicnotch
+Name: DynamicNotch
+Description: A simple tappable Dynamic Island-style overlay for older iPhones.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 100
+Filename: debs/DynamicNotch.deb
+Size: 7918
+MD5sum: 94b85f7bdbbe7adbf65a8d09eceff50b
+SHA256: 4e3d08fc121455823e681f805a66039c12e3b80dbef870abe469a17be7444461
+
