@@ -1,0 +1,9 @@
+Package: com.pushpadevie5.splitscreen
+Name: SplitScreen
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Experimental two-app live split-screen prototype. App compatibility is not guaranteed.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate

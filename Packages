@@ -28,6 +28,21 @@ Size: 19010
 MD5sum: 8f9557fcf289071ac3058f126756130d
 SHA256: fd6ad4e83eee07906588d62c6ad222b2e4d7b82f4bf415fe415f565eb683dce7
 
+Package: com.pushpadevie5.splitscreen
+Name: SplitScreen
+Description: Experimental two-app live split-screen prototype. App compatibility is not guaranteed.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 156
+Filename: debs/SplitScreen.deb
+Size: 23720
+MD5sum: 8363504e245dcadd0648921bcd4bf7f1
+SHA256: 6600fb150821d81173f30edd916705ebeea2679db765344ee9c86542dfc62cd0
+
 Package: com.pushpadevie5.dynamicnotch-keyring
 Name: DynamicNotch Archive Keyring
 Version: 1.0.0
