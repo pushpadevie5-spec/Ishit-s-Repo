@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: pushpadevie5-spec
+Label: DynamicNotch
+Suite: stable
+Codename: stable
+Date: Fri, 11 Dec 2026 17:51:35 +0000
+Architectures: iphoneos-arm64 all
+Components: main
+Description: Rootless DynamicNotch package repository
+SHA256:
+ d096e4d930c55743162317b0e0f90a4f465ed591467080f32e9957b197d845eb              855 Packages
+ 4411a3162e2195c00fbbb1e3c7fade67c9b5e6dcc4adc2a824192267ca0223ba              479 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEE/ysHyDiAx9rlTt+XSpKOZVlAUBQFAmscOCcACgkQSpKOZVlA
+UBTougwAow9ZkYLLCL86uoXCbDnnB7ivG481Qnq7tp7rHAEK8NswTqegfNk5gH/e
+Of6oKTGVg1N0rAqVUjs5c0AMoh2WG3uhlLGQJ7ZSlYe44Xf03u4jl1wK9hfSxpCk
+a+VM2yyeO8gbQXX3ju+AT0+tA2HALuZifo7kuwkgR6EJjkw9oL6mbTRx4jALwrn3
+XZFTthfIRU5mft5uHN3/WJTcKVssL3GvQbN3ayZmLjJXny8rCLgQs4C+MUIdCM58
+8gCq/yjCwDttmTr72RIlIiqyOxFM3dIKGfwQdvuMZVGBDBbj+mCCKYSBx6PMR+9t
+ftnTExzu2FaCRgI/vPv3tjgdqO2ZiGnD8SSuUeXWfNRgiv8ulNrR2zibkTLKav3z
+LE7kpPlbKUB0llxKojjfvSWTFUdK2WHbwR4jz727ms/NUmOEj5YmKhacY6LmgbQC
+nIL4PU4sA2otNZXPmHU13KWNGjhxSHBCWEfe0kzWqQvjqJtKKUP6UnTaokbiullr
+HCKlAfNg
+=2zdy
+-----END PGP SIGNATURE-----

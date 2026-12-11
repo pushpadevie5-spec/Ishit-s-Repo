@@ -13,3 +13,15 @@ Size: 7918
 MD5sum: 94b85f7bdbbe7adbf65a8d09eceff50b
 SHA256: 4e3d08fc121455823e681f805a66039c12e3b80dbef870abe469a17be7444461
 
+Package: com.pushpadevie5.dynamicnotch-keyring
+Name: DynamicNotch Archive Keyring
+Version: 1.0.0
+Architecture: all
+Maintainer: pushpadevie5-spec
+Description: Public signing key for the DynamicNotch package repository.
+Section: admin
+Filename: debs/DynamicNotch-keyring.deb
+Size: 1562
+MD5sum: 7e1544dcd5b452a2bc745200210a891c
+SHA256: dc5096ec110793619e5989c9aa1b65f953b6f965389f7e69400e192ad8d29e3d
+

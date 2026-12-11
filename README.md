@@ -6,8 +6,12 @@ physical display notch.
 
 ## Add to Sileo
 
-1. Open **Sileo** and go to **Sources**.
-2. Tap **+** and add this repository URL:
+This repository is signed. Install its keyring package once before adding the
+source:
+
+1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/main/debs/DynamicNotch-keyring.deb)
+   and install it with Filza or Sileo.
+2. Open **Sileo**, go to **Sources**, tap **+**, and add:
 
    `https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/main/`
 
@@ -15,3 +19,6 @@ physical display notch.
 
 The package is intended for the Dopamine rootless jailbreak. It has been built
 for arm64 and targets iOS 15.0 or later.
+
+The archive signing key fingerprint is
+`FF2B 07C8 3880 C7DA E54E DF97 4A92 8E65 5940 5014`.
