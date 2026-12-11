@@ -1,11 +1,11 @@
 Origin: pushpadevie5-spec
-Label: DynamicNotch, StandBy, and experimental SplitScreen
+Label: DynamicNotch, StandBy, SplitScreen, and NotificationSummary
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 18:56:17 +0000
+Date: Fri, 11 Dec 2026 19:12:19 +0000
 Architectures: iphoneos-arm64 all
 Components: main
 Description: Separate rootless tweaks for older iPhones
 SHA256:
- e79e5925fe6dfdf6c156ae2aa64ebe0be113a8ff24bd6bced82676628948ebe4             1794 Packages
- 1f5a740527e8c444d5f1b57022e75ffd9942dea6466d5912d0ecb3df6d6c2f56              797 Packages.gz
+ 11fb488173e6cf5a9f608bb55c1a797e6afbc331ca095712d95d802ccc61daca             2578 Packages
+ 760356be0fdcca3924f1af4ee82c93684061cb101243875c7d4822c73b9fb03c             1104 Packages.gz

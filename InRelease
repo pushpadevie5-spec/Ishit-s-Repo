@@ -1,28 +1,28 @@
 -----BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
+Hash: SHA256
 
 Origin: pushpadevie5-spec
-Label: DynamicNotch, StandBy, and experimental SplitScreen
+Label: DynamicNotch, StandBy, SplitScreen, and NotificationSummary
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 18:56:17 +0000
+Date: Fri, 11 Dec 2026 19:12:19 +0000
 Architectures: iphoneos-arm64 all
 Components: main
 Description: Separate rootless tweaks for older iPhones
 SHA256:
- e79e5925fe6dfdf6c156ae2aa64ebe0be113a8ff24bd6bced82676628948ebe4             1794 Packages
- 1f5a740527e8c444d5f1b57022e75ffd9942dea6466d5912d0ecb3df6d6c2f56              797 Packages.gz
+ 11fb488173e6cf5a9f608bb55c1a797e6afbc331ca095712d95d802ccc61daca             2578 Packages
+ 760356be0fdcca3924f1af4ee82c93684061cb101243875c7d4822c73b9fb03c             1104 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/ysHyDiAx9rlTt+XSpKOZVlAUBQFAmscR1EACgkQSpKOZVlA
-UBSTmAv+NpVqc9ulOoSdeGDu7UFpZrW50hWk47bBk352TLp7HVY3A6CUdKpHy5KD
-nDIwU9pb0oL+KnRRitUYZceMN5kpAys6rmEWFKvimJrNdlCzcVhtBG/iSTc65z+M
-S1bd+WuewR/OsEJZlOemH7Hl5qhR4Mm/bipQWmw/WGYoV3gzInByPw2TLALcGZwS
-NQqYmKi3ZSCiFcDk3QuFm5PAmB5Bf1HSBGGlsGNuLD1msc+1jM5YMTIi41QzC25N
-0MYLbRdgy8n4feSihidZPyA5U/x7TXELHVZHpeLqvXW+Bh2kQF9BOcXrcKb42273
-d9ZCHaK+x6/4nrrn22n6gWxHR6SONRd9+RHvT/qEBchAceq5ojjbSfMDf2Dyqa4y
-wDXTlmeP+KCMYDH1G5QE9rOb0hIpAavbZ052aT6lOLQAgRtv+yGx8v4fTZl4PTFB
-jKlvxfg7+cIo/XYsAYvD774dgoBi1Xzi0rnXWpCL1hM6FqIYQRMmGJHIy9IWXHuY
-rKFQWYML
-=X01I
+iQGzBAEBCAAdFiEEiVAlVzYmvYl+6copVsiiwzWRV3IFAmscSxMACgkQVsiiwzWR
+V3J3wQv8D6PVif1ix9fmTs8oV3x+vEygiv8P8en7nLcli4zVBVK60+hxjWDPN3Xf
+PaFG7bfGTrktSeNY647vSVcYcZ9PaW9jv5vtK31Qs27dFC3gyFcHvFxVklD4PayP
+A/6TpgmX2dojUx33l87zMJqhmfEVZTl0KS4TyiMkngRwcIEKtxdBgNJsGw5DjbbX
+WbLdDXLUwkesIbVjrV8NURaXT2ASbJsmlS+a3WkeJ4fNeOgwo49nuUXw9wKIVsNQ
+9dtCl1MkxSVHKP0MOTLygGlB2OtAhKafOv2ndBnzVoQAf8frmocny4Xyox2v1lYk
+d+vLMs14S/HxokirOe1JuJHH9oscyUl3ueSEX5YDEIkdD2FlJnc8i0OkFQJTiEct
+czD9LUrFwS3ZZSPzWvR9aqVLtlV4SsJcCf6foIIVbM/NNyiFNQC719RPp+ZZ9u1H
+Abl2cI2OG9JbwOavYgrNvoBtroZQuh5OJMu3fbS8qvohXvxkjtgrTjSjTxA3cPc5
+Qmh+FsvE
+=iAHd
 -----END PGP SIGNATURE-----

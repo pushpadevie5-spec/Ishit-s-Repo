@@ -1,0 +1,9 @@
+{
+    entry = {
+        bundle = NotificationSummaryPrefs;
+        cell = PSLinkCell;
+        detail = NSRootListController;
+        isController = 1;
+        label = Notification Summary;
+    };
+}

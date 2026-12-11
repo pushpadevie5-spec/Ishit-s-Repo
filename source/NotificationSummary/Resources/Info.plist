@@ -1,0 +1,8 @@
+{
+    CFBundleExecutable = NotificationSummaryPrefs;
+    CFBundleIdentifier = com.pushpadevie5.notificationsummary.preferences;
+    CFBundleName = NotificationSummaryPrefs;
+    CFBundlePackageType = BNDL;
+    CFBundleShortVersionString = "0.1.0";
+    CFBundleVersion = "1";
+}

@@ -1,0 +1,9 @@
+Package: com.pushpadevie5.notificationsummary
+Name: NotificationSummary
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Opt-in AI summaries for grouped notifications. Notification text is sent to your selected provider only after consent.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader

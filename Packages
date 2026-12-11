@@ -1,57 +1,77 @@
 Package: com.pushpadevie5.dynamicnotch
-Name: DynamicNotch
-Description: A tappable Dynamic Island-style software overlay for older iPhones.
-Maintainer: pushpadevie5-spec
-Author: pushpadevie5-spec
-Section: Tweaks
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64
 Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: pushpadevie5-spec
 Installed-Size: 108
+Depends: mobilesubstrate
 Filename: debs/DynamicNotch.deb
 Size: 7970
 MD5sum: 49062d1adbfec3b96cbeb18e726c92b9
+SHA1: 25c95afaaa0e03d203f6f80ab8209e22b323160a
 SHA256: b4bfd10051100f141067d2d1cc276c803d56d83f30b20c7d98e5f3df64289f1f
-
-Package: com.pushpadevie5.standby
-Name: StandBy
-Description: StandBy-style clock and selected photo while charging in landscape.
-Maintainer: pushpadevie5-spec
-Author: pushpadevie5-spec
 Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
+Description: A tappable Dynamic Island-style software overlay for older iPhones.
+Author: pushpadevie5-spec
+Name: DynamicNotch
+
+Package: com.pushpadevie5.dynamicnotch-keyring
+Version: 1.1.0
+Architecture: all
+Maintainer: pushpadevie5-spec
+Filename: debs/DynamicNotch-keyring.deb
+Size: 2450
+MD5sum: 5073a42f1c28eb489db3f407aa60c0ff
+SHA1: 85a4419c3d04348fc5d09731cb016daea102bd7b
+SHA256: 42bfe6510464b6463252e0fc1ad7d04944dc6925ad744977d3e95800a3fe8fff
+Section: admin
+Description: Public signing key for the DynamicNotch package repository.
+Name: DynamicNotch Archive Keyring
+
+Package: com.pushpadevie5.notificationsummary
+Version: 0.1.0
 Architecture: iphoneos-arm64
-Version: 1.0.0
+Maintainer: pushpadevie5-spec
 Installed-Size: 232
-Filename: debs/StandBy.deb
-Size: 19010
-MD5sum: 8f9557fcf289071ac3058f126756130d
-SHA256: fd6ad4e83eee07906588d62c6ad222b2e4d7b82f4bf415fe415f565eb683dce7
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/NotificationSummary.deb
+Size: 23674
+MD5sum: f41852db1c9596325238df3acb85b118
+SHA1: 0e05b0b60983a364449d09a3b387389d22427f5d
+SHA256: 59920f6a87748aeefedfed866aafffc526fa509fcd98033fb5fff0874d24ac3b
+Section: Tweaks
+Description: Opt-in AI summaries for grouped notifications. Notification text is sent to your selected provider only after consent.
+Author: pushpadevie5-spec
+Name: NotificationSummary
 
 Package: com.pushpadevie5.splitscreen
-Name: SplitScreen
-Description: Experimental two-app live split-screen prototype. App compatibility is not guaranteed.
-Maintainer: pushpadevie5-spec
-Author: pushpadevie5-spec
-Section: Tweaks
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64
 Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: pushpadevie5-spec
 Installed-Size: 156
+Depends: mobilesubstrate
 Filename: debs/SplitScreen.deb
 Size: 23720
 MD5sum: 8363504e245dcadd0648921bcd4bf7f1
+SHA1: 4b0f27d10da256e28e6370e341e61b30ae4ead16
 SHA256: 6600fb150821d81173f30edd916705ebeea2679db765344ee9c86542dfc62cd0
+Section: Tweaks
+Description: Experimental two-app live split-screen prototype. App compatibility is not guaranteed.
+Author: pushpadevie5-spec
+Name: SplitScreen
 
-Package: com.pushpadevie5.dynamicnotch-keyring
-Name: DynamicNotch Archive Keyring
+Package: com.pushpadevie5.standby
 Version: 1.0.0
-Architecture: all
+Architecture: iphoneos-arm64
 Maintainer: pushpadevie5-spec
-Description: Public signing key for the DynamicNotch package repository.
-Section: admin
-Filename: debs/DynamicNotch-keyring.deb
-Size: 1562
-MD5sum: 7e1544dcd5b452a2bc745200210a891c
-SHA256: dc5096ec110793619e5989c9aa1b65f953b6f965389f7e69400e192ad8d29e3d
+Installed-Size: 232
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/StandBy.deb
+Size: 19010
+MD5sum: 8f9557fcf289071ac3058f126756130d
+SHA1: 69b1be60f37db3ed59a2779ca5427ef4cd7e8a48
+SHA256: fd6ad4e83eee07906588d62c6ad222b2e4d7b82f4bf415fe415f565eb683dce7
+Section: Tweaks
+Description: StandBy-style clock and selected photo while charging in landscape.
+Author: pushpadevie5-spec
+Name: StandBy
 
