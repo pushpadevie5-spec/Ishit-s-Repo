@@ -1,17 +1,32 @@
 Package: com.pushpadevie5.dynamicnotch
 Name: DynamicNotch
-Description: StandBy-style charging clock and photo display, plus a Dynamic Island-style overlay.
+Description: A tappable Dynamic Island-style software overlay for older iPhones.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 108
+Filename: debs/DynamicNotch.deb
+Size: 7970
+MD5sum: 49062d1adbfec3b96cbeb18e726c92b9
+SHA256: b4bfd10051100f141067d2d1cc276c803d56d83f30b20c7d98e5f3df64289f1f
+
+Package: com.pushpadevie5.standby
+Name: StandBy
+Description: StandBy-style clock and selected photo while charging in landscape.
 Maintainer: pushpadevie5-spec
 Author: pushpadevie5-spec
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.1.0
-Installed-Size: 236
-Filename: debs/DynamicNotch.deb
-Size: 20844
-MD5sum: 09e7c5cc31412049027dd250e5314929
-SHA256: 77f900d7a42dc47855bd0ecb6ca7766fcb1a461efbdaeecfe54a9a17727169d9
+Version: 1.0.0
+Installed-Size: 232
+Filename: debs/StandBy.deb
+Size: 19010
+MD5sum: 8f9557fcf289071ac3058f126756130d
+SHA256: fd6ad4e83eee07906588d62c6ad222b2e4d7b82f4bf415fe415f565eb683dce7
 
 Package: com.pushpadevie5.dynamicnotch-keyring
 Name: DynamicNotch Archive Keyring

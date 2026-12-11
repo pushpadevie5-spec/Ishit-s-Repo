@@ -6,17 +6,17 @@
 - (NSArray *)specifiers;
 @end
 
-@interface DNRootListController : PSListController <PHPickerViewControllerDelegate>
+@interface SBRootListController : PSListController <PHPickerViewControllerDelegate>
 @property(nonatomic, strong) UIImageView *previewView;
 @property(nonatomic, strong) UILabel *photoStatusLabel;
 @end
 
-static NSString *const DNPreferencesDomain = @"com.pushpadevie5.dynamicnotch";
-static NSString *const DNPhotoPreferenceKey = @"StandbyPhotoData";
-static NSString *const DNPreferencesChangedNotification =
-    @"com.pushpadevie5.dynamicnotch/preferences-changed";
+static NSString *const SBPreferencesDomain = @"com.pushpadevie5.standby";
+static NSString *const SBPhotoPreferenceKey = @"StandbyPhotoData";
+static NSString *const SBPreferencesChangedNotification =
+    @"com.pushpadevie5.standby/preferences-changed";
 
-@implementation DNRootListController
+@implementation SBRootListController
 
 - (NSArray *)specifiers {
     return @[];
@@ -124,7 +124,7 @@ static NSString *const DNPreferencesChangedNotification =
                       return;
                   }
 
-                  DNRootListController *controller = weakSelf;
+                  SBRootListController *controller = weakSelf;
                   if (!controller) {
                       return;
                   }
@@ -135,21 +135,21 @@ static NSString *const DNPreferencesChangedNotification =
                   }
 
                   dispatch_async(dispatch_get_main_queue(), ^{
-                      DNRootListController *strongSelf = weakSelf;
+                      SBRootListController *strongSelf = weakSelf;
                       if (!strongSelf) {
                           return;
                       }
-                      CFPreferencesSetAppValue((__bridge CFStringRef)DNPhotoPreferenceKey,
+                      CFPreferencesSetAppValue((__bridge CFStringRef)SBPhotoPreferenceKey,
                                                (__bridge CFDataRef)photoData,
-                                               (__bridge CFStringRef)DNPreferencesDomain);
+                                               (__bridge CFStringRef)SBPreferencesDomain);
                       if (!CFPreferencesAppSynchronize(
-                              (__bridge CFStringRef)DNPreferencesDomain)) {
+                              (__bridge CFStringRef)SBPreferencesDomain)) {
                           [strongSelf showPhotoError:@"The photo settings could not be saved."];
                           return;
                       }
                       CFNotificationCenterPostNotification(
                           CFNotificationCenterGetDarwinNotifyCenter(),
-                          (__bridge CFStringRef)DNPreferencesChangedNotification,
+                          (__bridge CFStringRef)SBPreferencesChangedNotification,
                           NULL,
                           NULL,
                           true);
@@ -172,15 +172,15 @@ static NSString *const DNPreferencesChangedNotification =
 }
 
 - (void)removePhoto {
-    CFPreferencesSetAppValue((__bridge CFStringRef)DNPhotoPreferenceKey,
+    CFPreferencesSetAppValue((__bridge CFStringRef)SBPhotoPreferenceKey,
                              NULL,
-                             (__bridge CFStringRef)DNPreferencesDomain);
-    if (!CFPreferencesAppSynchronize((__bridge CFStringRef)DNPreferencesDomain)) {
+                             (__bridge CFStringRef)SBPreferencesDomain);
+    if (!CFPreferencesAppSynchronize((__bridge CFStringRef)SBPreferencesDomain)) {
         [self showPhotoError:@"The photo setting could not be cleared."];
         return;
     }
     CFNotificationCenterPostNotification(CFNotificationCenterGetDarwinNotifyCenter(),
-                                         (__bridge CFStringRef)DNPreferencesChangedNotification,
+                                         (__bridge CFStringRef)SBPreferencesChangedNotification,
                                          NULL,
                                          NULL,
                                          true);
@@ -189,8 +189,8 @@ static NSString *const DNPreferencesChangedNotification =
 
 - (void)refreshPhotoPreview {
     NSData *photoData = CFBridgingRelease(CFPreferencesCopyAppValue(
-        (__bridge CFStringRef)DNPhotoPreferenceKey,
-        (__bridge CFStringRef)DNPreferencesDomain));
+        (__bridge CFStringRef)SBPhotoPreferenceKey,
+        (__bridge CFStringRef)SBPreferencesDomain));
     self.previewView.image = photoData ? [UIImage imageWithData:photoData] : nil;
     self.photoStatusLabel.text = photoData ? @"Selected photo" : @"No photo selected";
 }

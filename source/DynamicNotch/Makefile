@@ -9,14 +9,6 @@ DynamicNotch_FILES = Tweak.xm
 DynamicNotch_FRAMEWORKS = UIKit
 DynamicNotch_CFLAGS = -fobjc-arc
 
-BUNDLE_NAME = DynamicNotchPrefs
-DynamicNotchPrefs_FILES = DNRootListController.m
-DynamicNotchPrefs_FRAMEWORKS = UIKit PhotosUI
-DynamicNotchPrefs_PRIVATE_FRAMEWORKS = Preferences
-DynamicNotchPrefs_INSTALL_PATH = /Library/PreferenceBundles
-DynamicNotchPrefs_CFLAGS = -fobjc-arc
-
 INSTALL_TARGET_PROCESSES = SpringBoard
 
 include $(THEOS_MAKE_PATH)/tweak.mk
-include $(THEOS_MAKE_PATH)/bundle.mk

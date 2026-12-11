@@ -1,8 +1,8 @@
 {
     entry = {
-        bundle = DynamicNotchPrefs;
+        bundle = StandByPrefs;
         cell = PSLinkCell;
-        detail = DNRootListController;
+        detail = SBRootListController;
         isController = 1;
         label = StandBy;
     };

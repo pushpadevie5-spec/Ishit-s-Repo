@@ -1,11 +1,11 @@
 Origin: pushpadevie5-spec
-Label: DynamicNotch
+Label: DynamicNotch and StandBy
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 18:23:03 +0000
+Date: Fri, 11 Dec 2026 18:27:34 +0000
 Architectures: iphoneos-arm64 all
 Components: main
-Description: Rootless DynamicNotch StandBy package repository
+Description: Separate rootless DynamicNotch and StandBy tweaks
 SHA256:
- ae9a4e5961ea90608d7c2cf482581a88eeb407f936f610745795a139c9796a48              893 Packages
- 157f245851fc1aa8ebd976d8e0deab12b985778b1da7fe66c94d82943eefbc8e              506 Packages.gz
+ f9840eea7947b017ca80501f9d304e6eb463bdb0927e006216a65b4a218d968c             1319 Packages
+ 784768fc061fb5f3d7a905a48d05f4b87faec14a6f6674f99f941bd0f4017899              637 Packages.gz

@@ -1,0 +1,9 @@
+Package: com.pushpadevie5.standby
+Name: StandBy
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: StandBy-style clock and selected photo while charging in landscape.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader

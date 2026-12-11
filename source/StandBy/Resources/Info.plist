@@ -1,0 +1,8 @@
+{
+    CFBundleExecutable = StandByPrefs;
+    CFBundleIdentifier = com.pushpadevie5.standby.preferences;
+    CFBundleName = StandByPrefs;
+    CFBundlePackageType = BNDL;
+    CFBundleShortVersionString = "1.0";
+    CFBundleVersion = "1";
+}

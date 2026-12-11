@@ -1,9 +1,14 @@
 # DynamicNotch Sileo repository
 
-DynamicNotch adds a software Dynamic Island-style pill and a StandBy-style
-clock/photo view for arm64 iPhones running iOS 15 or later. StandBy appears
-while the device is charging in landscape. Choose a picture in **Settings →
-StandBy**. The iPhone 7 Plus has no physical notch; the pill is an overlay.
+This repository contains two separate tweaks for rootless arm64 iPhones on
+iOS 15 or later:
+
+- **DynamicNotch** adds a tappable software Dynamic Island-style pill.
+- **StandBy** independently displays a clock while charging in landscape.
+  Choose its optional photo in **Settings → StandBy**.
+
+Install either tweak or both. The iPhone 7 Plus has no physical notch; the
+DynamicNotch pill is a software overlay.
 
 ## Add to Sileo
 
@@ -12,16 +17,16 @@ source:
 
 1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/1d9052c1b082b81c46e03c829e18b273fda81409/debs/DynamicNotch-keyring.deb)
    and install it with Filza or Sileo.
-2. Open **Sileo**, go to **Sources**, tap **+**, and add:
+2. If you already added the earlier repository source, remove it. Open
+   **Sileo → Sources → +** and add the updated source:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/1d9052c1b082b81c46e03c829e18b273fda81409/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/REPO_REVISION/`
 
-3. Search for **DynamicNotch**, install it, then respring.
+3. Search for **DynamicNotch** and/or **StandBy**, install the tweak(s), then
+   respring.
 
-The package requires a rootless jailbreak and PreferenceLoader. It is built for
-arm64 and targets iOS 15.0 or later. It keeps the screen awake only while
-StandBy is active; the display turns back off when unplugged or returned to
-portrait orientation.
+StandBy requires PreferenceLoader. Its display stays awake only while
+charging in landscape, and turns off when unplugged or returned to portrait.
 
 The archive signing key fingerprint is
 `FF2B 07C8 3880 C7DA E54E DF97 4A92 8E65 5940 5014`.
