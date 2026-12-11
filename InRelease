@@ -5,24 +5,24 @@ Origin: pushpadevie5-spec
 Label: DynamicNotch
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 17:51:35 +0000
+Date: Fri, 11 Dec 2026 18:23:03 +0000
 Architectures: iphoneos-arm64 all
 Components: main
-Description: Rootless DynamicNotch package repository
+Description: Rootless DynamicNotch StandBy package repository
 SHA256:
- d096e4d930c55743162317b0e0f90a4f465ed591467080f32e9957b197d845eb              855 Packages
- 4411a3162e2195c00fbbb1e3c7fade67c9b5e6dcc4adc2a824192267ca0223ba              479 Packages.gz
+ ae9a4e5961ea90608d7c2cf482581a88eeb407f936f610745795a139c9796a48              893 Packages
+ 157f245851fc1aa8ebd976d8e0deab12b985778b1da7fe66c94d82943eefbc8e              506 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/ysHyDiAx9rlTt+XSpKOZVlAUBQFAmscOCcACgkQSpKOZVlA
-UBTougwAow9ZkYLLCL86uoXCbDnnB7ivG481Qnq7tp7rHAEK8NswTqegfNk5gH/e
-Of6oKTGVg1N0rAqVUjs5c0AMoh2WG3uhlLGQJ7ZSlYe44Xf03u4jl1wK9hfSxpCk
-a+VM2yyeO8gbQXX3ju+AT0+tA2HALuZifo7kuwkgR6EJjkw9oL6mbTRx4jALwrn3
-XZFTthfIRU5mft5uHN3/WJTcKVssL3GvQbN3ayZmLjJXny8rCLgQs4C+MUIdCM58
-8gCq/yjCwDttmTr72RIlIiqyOxFM3dIKGfwQdvuMZVGBDBbj+mCCKYSBx6PMR+9t
-ftnTExzu2FaCRgI/vPv3tjgdqO2ZiGnD8SSuUeXWfNRgiv8ulNrR2zibkTLKav3z
-LE7kpPlbKUB0llxKojjfvSWTFUdK2WHbwR4jz727ms/NUmOEj5YmKhacY6LmgbQC
-nIL4PU4sA2otNZXPmHU13KWNGjhxSHBCWEfe0kzWqQvjqJtKKUP6UnTaokbiullr
-HCKlAfNg
-=2zdy
+iQGzBAEBCgAdFiEE/ysHyDiAx9rlTt+XSpKOZVlAUBQFAmscP4cACgkQSpKOZVlA
+UBQU6QwAw0iSQzypFlNiq1DsHOoTxLIy3Bu/w9wG57OJ0ZfcVTrLenTlyYporS1a
+AFZgLVy71pJfV0gBwrStvj8mRRUdrGKCVC59I7JdAwdIWFjTE04h12Hj8UBJR3LA
+EOdj1XNLz5YPQIJ4lgx1tv0UKBS6qAkek/pqkMn4tP6VBI3BiaQjUD2Fbn6Yu5cS
+Sh7Sy7zSAu9WOhLMm8tb3ADX8i2QKWUjiwjHHY19xhgNngTN7Q4oTHJ5iRmNcqve
+JcaZO7+fjdHlmIYTyjWMHEIg1O2XvwFyOk7O+nVgAd/9bj7e65xNvHcAGwjCdoca
+/IS6ordVVziDJq4I1TcIkHRJ8gLPyUc7/eADEExfnSRV1YJdRwrw4JoevVyAbewJ
+J93ikKkGCxAg58xJeHqstrlxuHSjdakApcHsPv46/ZgjPcyr4NWrvxRxjrQHFVvh
+Bkh+Af8z3h6pA2QptqZYYHD7S+k9tm9/Q7RMmo9PZOEuNZD5DZpgIN21HtLMYrRa
+k54/KULR
+=JzUm
 -----END PGP SIGNATURE-----

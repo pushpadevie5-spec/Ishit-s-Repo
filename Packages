@@ -1,17 +1,17 @@
 Package: com.pushpadevie5.dynamicnotch
 Name: DynamicNotch
-Description: A simple tappable Dynamic Island-style overlay for older iPhones.
+Description: StandBy-style charging clock and photo display, plus a Dynamic Island-style overlay.
 Maintainer: pushpadevie5-spec
 Author: pushpadevie5-spec
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 100
+Version: 1.1.0
+Installed-Size: 236
 Filename: debs/DynamicNotch.deb
-Size: 7918
-MD5sum: 94b85f7bdbbe7adbf65a8d09eceff50b
-SHA256: 4e3d08fc121455823e681f805a66039c12e3b80dbef870abe469a17be7444461
+Size: 20844
+MD5sum: 09e7c5cc31412049027dd250e5314929
+SHA256: 77f900d7a42dc47855bd0ecb6ca7766fcb1a461efbdaeecfe54a9a17727169d9
 
 Package: com.pushpadevie5.dynamicnotch-keyring
 Name: DynamicNotch Archive Keyring

@@ -1,0 +1,9 @@
+Package: com.pushpadevie5.dynamicnotch
+Name: DynamicNotch
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: StandBy-style charging clock and photo display, plus a Dynamic Island-style overlay.
+Maintainer: pushpadevie5-spec
+Author: pushpadevie5-spec
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
