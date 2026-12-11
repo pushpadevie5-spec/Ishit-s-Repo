@@ -10,11 +10,11 @@ StandBy**. The iPhone 7 Plus has no physical notch; the pill is an overlay.
 This repository is signed. Install its keyring package once before adding the
 source:
 
-1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/c5fcfdd4a05041ac3156f3b2032704ee896f2bd7/debs/DynamicNotch-keyring.deb)
+1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/1d9052c1b082b81c46e03c829e18b273fda81409/debs/DynamicNotch-keyring.deb)
    and install it with Filza or Sileo.
 2. Open **Sileo**, go to **Sources**, tap **+**, and add:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/REPO_REVISION/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/1d9052c1b082b81c46e03c829e18b273fda81409/`
 
 3. Search for **DynamicNotch**, install it, then respring.
 
