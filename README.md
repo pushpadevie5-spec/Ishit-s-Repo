@@ -9,11 +9,11 @@ physical display notch.
 This repository is signed. Install its keyring package once before adding the
 source:
 
-1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/main/debs/DynamicNotch-keyring.deb)
+1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/c5fcfdd4a05041ac3156f3b2032704ee896f2bd7/debs/DynamicNotch-keyring.deb)
    and install it with Filza or Sileo.
 2. Open **Sileo**, go to **Sources**, tap **+**, and add:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/main/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/c5fcfdd4a05041ac3156f3b2032704ee896f2bd7/`
 
 3. Search for **DynamicNotch**, install it, then respring.
 
