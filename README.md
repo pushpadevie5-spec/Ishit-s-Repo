@@ -15,12 +15,12 @@ DynamicNotch pill is a software overlay.
 This repository is signed. Install its keyring package once before adding the
 source:
 
-1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/1d9052c1b082b81c46e03c829e18b273fda81409/debs/DynamicNotch-keyring.deb)
+1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/905749ff90c47e7244d09722cb8f70219ad1cd12/debs/DynamicNotch-keyring.deb)
    and install it with Filza or Sileo.
 2. If you already added the earlier repository source, remove it. Open
    **Sileo → Sources → +** and add the updated source:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/REPO_REVISION/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/905749ff90c47e7244d09722cb8f70219ad1cd12/`
 
 3. Search for **DynamicNotch** and/or **StandBy**, install the tweak(s), then
    respring.
