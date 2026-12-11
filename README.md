@@ -9,7 +9,7 @@ physical display notch.
 1. Open **Sileo** and go to **Sources**.
 2. Tap **+** and add this repository URL:
 
-   `https://pushpadevie5-spec.github.io/DynamicNotch-download/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/DynamicNotch-download/main/`
 
 3. Search for **DynamicNotch**, install it, then respring.
 
