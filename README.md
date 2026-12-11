@@ -22,12 +22,12 @@ is a software overlay.
 This repository is signed. Install its keyring package once before adding the
 source:
 
-1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/905749ff90c47e7244d09722cb8f70219ad1cd12/debs/DynamicNotch-keyring.deb)
+1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/9f0ace75785c2dfe459aed2c5d3b820331ebec7d/debs/DynamicNotch-keyring.deb)
    and install it with Filza or Sileo.
 2. If you already added the earlier repository source, remove it. Open
    **Sileo → Sources → +** and add the updated source:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/905749ff90c47e7244d09722cb8f70219ad1cd12/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/9f0ace75785c2dfe459aed2c5d3b820331ebec7d/`
 
 3. Search for **DynamicNotch**, **StandBy**, and/or **SplitScreen**, install
    the tweak(s), then respring.
