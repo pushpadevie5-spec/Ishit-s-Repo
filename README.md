@@ -29,14 +29,13 @@ is a software overlay.
 This repository is signed. Install its keyring package once before adding the
 source:
 
-1. [Download the keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/9f0ace75785c2dfe459aed2c5d3b820331ebec7d/debs/DynamicNotch-keyring.deb)
-   and install it with Filza or Sileo.
-2. If you already added the earlier repository source, install the updated
-   keyring package linked above, remove the earlier source, then add the updated
-   source URL shown below. Open
-   **Sileo → Sources → +** and add the updated source:
+1. [Download and install the updated keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/debs/DynamicNotch-keyring.deb)
+   with Filza or Sileo. It contains the current archive key and retains the
+   previous key for compatibility.
+2. If you already added the earlier repository source, remove it. Open
+   **Sileo → Sources → +** and add this updated, pinned source:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/9f0ace75785c2dfe459aed2c5d3b820331ebec7d/`
+   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/`
 
 3. Search for **DynamicNotch**, **StandBy**, **SplitScreen**, and/or
    **NotificationSummary**, install the tweak(s), then respring.
@@ -48,5 +47,7 @@ NotificationSummary is off by default. Configure it under
 **Settings → Notification Summary**. Summaries require a Gemini or Groq API key
 and an internet connection.
 
-The archive signing key fingerprint is
+The current archive signing key fingerprint is
+`8950 2557 3626 BD89 7EE9 CA29 56C8 A2C3 3591 5772`. The upgraded keyring
+also retains the previous key fingerprint:
 `FF2B 07C8 3880 C7DA E54E DF97 4A92 8E65 5940 5014`.
