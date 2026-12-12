@@ -24,16 +24,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Stage repository files
+        run: |
+          mkdir -p _site/debs
+          cp InRelease Packages Packages.gz Release Release.gpg index.html _site/
+          cp -R debs/. _site/debs/
+          touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            InRelease
-            Packages
-            Packages.gz
-            README.md
-            Release
-            Release.gpg
-            debs
-            index.html
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
