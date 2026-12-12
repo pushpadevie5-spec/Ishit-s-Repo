@@ -39,7 +39,7 @@ source:
 2. If you already added the earlier repository source, remove it. Open
    **Sileo → Sources → +** and add this updated, pinned source:
 
-   `https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/c0300d01daca74510c8a5b03eacfcd570f2515d6/`
+   `https://pushpadevie5-spec.github.io/Ishit-s-Repo/`
 
 3. Search for **DynamicNotch**, **StandBy**, **SplitScreen**, and/or
    **NotificationSummary**, install the tweak(s), then respring.
