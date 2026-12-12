@@ -33,13 +33,13 @@ and controls may vary by app, audio route, or iOS version.
 This repository is signed. Install its keyring package once before adding the
 source:
 
-1. [Download and install the updated keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/Ishit-s-Repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/debs/DynamicNotch-keyring.deb)
+1. [Download and install the updated keyring package](https://raw.githubusercontent.com/pushpadevie5-spec/ishit-s-repo/346596f0bb7dd3d8847d3daf7a543db0a5ed605a/debs/DynamicNotch-keyring.deb)
    with Filza or Sileo. It contains the current archive key and retains the
    previous key for compatibility.
 2. If you already added the earlier repository source, remove it. Open
-   **Sileo → Sources → +** and add this updated, pinned source:
+   **Sileo → Sources → +** and add this stable source:
 
-   `https://pushpadevie5-spec.github.io/Ishit-s-Repo/`
+   `https://pushpadevie5-spec.github.io/ishit-s-repo/`
 
 3. Search for **DynamicNotch**, **StandBy**, **SplitScreen**, and/or
    **NotificationSummary**, install the tweak(s), then respring.
