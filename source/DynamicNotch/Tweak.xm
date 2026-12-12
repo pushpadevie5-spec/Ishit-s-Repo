@@ -170,12 +170,20 @@ static DNOverlayWindow *DNWindow;
 - (void)viewDidLayoutSubviews {
     [super viewDidLayoutSubviews];
     CGFloat screenWidth = CGRectGetWidth(self.view.bounds);
-    CGFloat width = self.expanded ? MIN(screenWidth - 24, 340) : 164;
+    CGFloat expandedWidth = self.hasTrack ? 340 : 260;
+    CGFloat width = self.expanded ? MIN(screenWidth - 24, expandedWidth) : 164;
     CGFloat height = self.expanded ? (self.hasTrack ? 126 : 64) : 38;
     self.island.frame = CGRectMake((screenWidth - width) / 2.0, 5, width, height);
     self.island.layer.cornerRadius = height / 2.0;
 
     if (!self.expanded) {
+        self.expandedArtworkView.hidden = YES;
+        self.titleLabel.hidden = YES;
+        self.artistLabel.hidden = YES;
+        self.detailsLabel.hidden = YES;
+        self.previousButton.hidden = YES;
+        self.playPauseButton.hidden = YES;
+        self.nextButton.hidden = YES;
         CGFloat side = 28;
         self.compactArtworkView.frame = CGRectMake(6, 5, side, side);
         self.compactTitleLabel.frame = CGRectMake(40, 0, width - 48, height);

@@ -5,10 +5,10 @@ Maintainer: pushpadevie5-spec
 Installed-Size: 132
 Depends: mobilesubstrate
 Filename: debs/DynamicNotch.deb
-Size: 15144
-MD5sum: 41db42caf4cedd61c35a2cf48e4d3c9c
-SHA1: 09f1158bd3b0148dee00da4780f75416929a688b
-SHA256: 3eb1f6c1fd3aa60b41dc12e6f50bed251cb1abb09e310a437fe6785e43456f78
+Size: 15288
+MD5sum: 563d4c35d766e4bb3858444c305f8a2f
+SHA1: ad5e69dd5eabdc29a215801168e036a9492598b3
+SHA256: d5cc1ef4cdc92713ce291ea645468fe7153034087bca1135bde983db4be71bb3
 Section: Tweaks
 Description: Dynamic Island-style media display with artwork and playback controls for older iPhones.
 Author: pushpadevie5-spec
