@@ -3,7 +3,9 @@
 This repository contains separate tweaks for rootless arm64 iPhones on
 iOS 15 or later:
 
-- **DynamicNotch** adds a tappable software Dynamic Island-style pill.
+- **DynamicNotch** displays Now Playing track info and artwork, with playback
+  controls in its expanded pill. It also shows time and battery when no track
+  is active.
 - **StandBy** independently displays a clock while charging in landscape.
   Choose its optional photo in **Settings → StandBy**.
 - **SplitScreen** is an experimental attempt to host two live apps side by
@@ -12,7 +14,9 @@ iOS 15 or later:
   Groq after you explicitly enable it and provide an API key in SpringBoard.
 
 Install any combination. The iPhone 7 Plus has no physical notch; DynamicNotch
-is a software overlay.
+is a software overlay. Its media display uses private iOS MediaRemote APIs and
+has not been tested on an iPhone 7 Plus running iOS 15.8.8. Playback display
+and controls may vary by app, audio route, or iOS version.
 
 > **SplitScreen warning:** It uses private iOS scene APIs and is not guaranteed
 > to work. One or both apps may fail to appear, pause, crash, or render

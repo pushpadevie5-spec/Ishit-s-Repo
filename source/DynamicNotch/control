@@ -1,8 +1,8 @@
 Package: com.pushpadevie5.dynamicnotch
 Name: DynamicNotch
-Version: 1.2.0
+Version: 1.3.0
 Architecture: iphoneos-arm64
-Description: A tappable Dynamic Island-style software overlay for older iPhones.
+Description: Dynamic Island-style media display with artwork and playback controls for older iPhones.
 Maintainer: pushpadevie5-spec
 Author: pushpadevie5-spec
 Section: Tweaks

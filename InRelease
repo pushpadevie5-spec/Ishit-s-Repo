@@ -5,24 +5,24 @@ Origin: pushpadevie5-spec
 Label: DynamicNotch, StandBy, SplitScreen, and NotificationSummary
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 19:12:19 +0000
+Date: Sat, 12 Dec 2026 09:00:50 +0000
 Architectures: iphoneos-arm64 all
 Components: main
 Description: Separate rootless tweaks for older iPhones
 SHA256:
- 11fb488173e6cf5a9f608bb55c1a797e6afbc331ca095712d95d802ccc61daca             2578 Packages
- 760356be0fdcca3924f1af4ee82c93684061cb101243875c7d4822c73b9fb03c             1104 Packages.gz
+ 5a933a61a8f29574d09a85772ee8c5394089de7120faf1b2dd3ccd36dd86b3fb             2600 Packages
+ 666b27cf645788a06fc566a90ccb6df01996d450d2ea69088ca4ec2c31640a91             1113 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEiVAlVzYmvYl+6copVsiiwzWRV3IFAmscSxMACgkQVsiiwzWR
-V3J3wQv8D6PVif1ix9fmTs8oV3x+vEygiv8P8en7nLcli4zVBVK60+hxjWDPN3Xf
-PaFG7bfGTrktSeNY647vSVcYcZ9PaW9jv5vtK31Qs27dFC3gyFcHvFxVklD4PayP
-A/6TpgmX2dojUx33l87zMJqhmfEVZTl0KS4TyiMkngRwcIEKtxdBgNJsGw5DjbbX
-WbLdDXLUwkesIbVjrV8NURaXT2ASbJsmlS+a3WkeJ4fNeOgwo49nuUXw9wKIVsNQ
-9dtCl1MkxSVHKP0MOTLygGlB2OtAhKafOv2ndBnzVoQAf8frmocny4Xyox2v1lYk
-d+vLMs14S/HxokirOe1JuJHH9oscyUl3ueSEX5YDEIkdD2FlJnc8i0OkFQJTiEct
-czD9LUrFwS3ZZSPzWvR9aqVLtlV4SsJcCf6foIIVbM/NNyiFNQC719RPp+ZZ9u1H
-Abl2cI2OG9JbwOavYgrNvoBtroZQuh5OJMu3fbS8qvohXvxkjtgrTjSjTxA3cPc5
-Qmh+FsvE
-=iAHd
+iQGzBAEBCAAdFiEEiVAlVzYmvYl+6copVsiiwzWRV3IFAmsdDUIACgkQVsiiwzWR
+V3I1Jgv9E/wh6h7mTipb85/pFGPW5OoLFjZ31l+bkx+D6WnyNo4wwR3Lllekb5oB
+FwfuG4vGJsBC4HSKT3iB7aEDjm5QpKtksPDouDB0qNL/tia0BtJsFD1crM9aGoKl
+nvZZ45SbNDZsZFNSU5pm9LYwDyz1S+Xt3IcHssEYyW3GnoYiFZsRzWkD67hPHx7d
+MH0OW1xOOgDGgsY3uFYIVHmqUvG3bk4FuxBDbKmdEM8QlbLeMWCFP+5aKfXhami9
+1DLvJolso/FhERy2QUUCUfYcyCHAZuvrRv3Tq6TBUQddGV8j6PAyV2XGcvchMl69
+oIVBubT9+awQ7GdGitOU1JpHe2fqxhUF726Gp/ICKRUUQlUmZcXSZ5lWImc6Ox8u
+3Ue5RA7Be6aHdkGiZ7DKSyHOEwSNKFo60kYdnsKUCOtkpgYjoKMStgl5VoUar/oq
+71f+VH6EWLztUeXlukfX67p534CUlOYXrnHHcomAc30OcsvDpefQSzy+pY/nk3kh
+YwhVpn7Z
+=5AVv
 -----END PGP SIGNATURE-----

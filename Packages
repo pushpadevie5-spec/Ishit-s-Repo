@@ -1,16 +1,16 @@
 Package: com.pushpadevie5.dynamicnotch
-Version: 1.2.0
+Version: 1.3.0
 Architecture: iphoneos-arm64
 Maintainer: pushpadevie5-spec
-Installed-Size: 108
+Installed-Size: 132
 Depends: mobilesubstrate
 Filename: debs/DynamicNotch.deb
-Size: 7970
-MD5sum: 49062d1adbfec3b96cbeb18e726c92b9
-SHA1: 25c95afaaa0e03d203f6f80ab8209e22b323160a
-SHA256: b4bfd10051100f141067d2d1cc276c803d56d83f30b20c7d98e5f3df64289f1f
+Size: 15144
+MD5sum: 41db42caf4cedd61c35a2cf48e4d3c9c
+SHA1: 09f1158bd3b0148dee00da4780f75416929a688b
+SHA256: 3eb1f6c1fd3aa60b41dc12e6f50bed251cb1abb09e310a437fe6785e43456f78
 Section: Tweaks
-Description: A tappable Dynamic Island-style software overlay for older iPhones.
+Description: Dynamic Island-style media display with artwork and playback controls for older iPhones.
 Author: pushpadevie5-spec
 Name: DynamicNotch
 
