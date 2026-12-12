@@ -27,7 +27,7 @@ jobs:
       - name: Stage repository files
         run: |
           mkdir -p _site/debs
-          cp InRelease Packages Packages.gz Release Release.gpg index.html _site/
+          cp CydiaIcon.png InRelease Packages Packages.gz Release Release.gpg index.html _site/
           cp -R debs/. _site/debs/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
